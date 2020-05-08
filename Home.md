@@ -7,3 +7,6 @@ Project:
 * Data analysis and presentation
 * Online interactive report
 
+Potential approaches:
+* Case study first - BMTC buses?
+* Macro level data - country wide energy demand/supply, energy flows?
