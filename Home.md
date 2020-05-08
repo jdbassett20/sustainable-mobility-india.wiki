@@ -10,3 +10,5 @@ Project:
 Potential approaches:
 * Case study first - BMTC buses?
 * Macro level data - country wide energy demand/supply, energy flows?
+* Mobility maps and energy?
+
